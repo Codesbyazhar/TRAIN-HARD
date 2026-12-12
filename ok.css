@@ -1,3 +1,39 @@
+
+
+    body{
+
+        background: linear-gradient(135deg, #0037ff,#e600ff);
+
+    }
+
+
+
+*{
+   
+    margin: 0%;
+    padding:0%;
+    
+}
+
+body{
+    display: flex;
+    justify-content: center;
+}
+
+h1,h2,h3{
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: aliceblue;
+    text-align: center;
+    width: 15px auto;
+}
+
+
+
+
+
 .card {
     background: rgba(255, 255, 255, 0.12);
     backdrop-filter: blur(10px);
@@ -7,8 +43,62 @@
     margin: 20px auto;
     max-width: 800px;
 }
-h1,h2,p,li,table,summary{
+p,table,summary{
 
     color: aliceblue;
     font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: lighter;
+}
+ol{
+    font-family: 'Courier New', Courier, monospace;
+    color: aliceblue;
+    font-size: 16px;
+}
+
+
+
+th,td,tr{
+text-align: center;
+border-collapse: collapse;
+text-transform: uppercase;
+
+transition: all ease 0.3s;
+
+}
+
+tr:hover{
+    background-color: rgb(118, 79, 236);
+    transform: scale(1.10);
+}
+
+h1,h2,h3,p,ol{
+
+    max-width: 900px;
+    line-height: 1.6;
+}
+
+.story-text{
+    text-align: left;
+    line-height: 1.6;
+}
+.float-image{
+    float: left;
+    height: 300px;
+    width: 200px;
+    margin: 5px 20px 10px;
+    border-radius: 12px;
+}
+.float-right{
+    float: right;
+    height: 300px;
+    width: 200px;
+    margin: 5px 10px 20px;
+    border-radius: 12px;
+}
+
+.ucl-celeb{
+    margin: 15px auto;
+    width: 300px auto;
+    border-radius: 12px;
 }
